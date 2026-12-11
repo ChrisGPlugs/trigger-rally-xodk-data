@@ -107,5 +107,6 @@ say where the originals are: the upstream 0.6.7 tarball (sourceforge.net/project
   (https://opengameart.org/content/cactus-sprite-texture-0); Trigger Rally icon by Jasmine and Richard Langridge if used.
   Author names for bush/ivy/mais to be filled in from the pages (P5).
 - **A4**: Font textures rendered from Source Code Pro, Copyright 2010–2020 Adobe (http://www.adobe.com/), with Reserved Font Name
-  'Source'. Licensed under the SIL Open Font License 1.1; ship `OFL.txt` with the data.
+  'Source'. Licensed under the SIL Open Font License 1.1; ship `OFL.txt` with the data (done: `doc/OFL-SourceCodePro.txt`,
+  in the data set's `licenses/` as `OFL.txt` beside `COPYING.txt`, `DATA_AUTHORS.txt` and this file; on the disc in `D:\licenses`).
 - Game data: Trigger Rally contributors (see `doc/DATA_AUTHORS.txt`), mostly GPL-2+; CC0 assets credited there.
